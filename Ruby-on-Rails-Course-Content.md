@@ -1,4 +1,5 @@
 Welcome to the Ruby-on-Rails-course Wiki Page!
+
 Ruby and Rails Topics - Wiki
 
 # Ruby Topics
@@ -84,13 +85,13 @@ Ruby and Rails Topics - Wiki
 # Extra
 
 
-# Networking
+###  Networking
 * Understanding Sockets
 * Client
 * Server
 * Multiple Client TCP/UDP Servers
 
- Threads & Concurrency
+### Threads & Concurrency
 * Creating Threads
 * Thread Life-cycle
 * Threads &amp; Exceptions
