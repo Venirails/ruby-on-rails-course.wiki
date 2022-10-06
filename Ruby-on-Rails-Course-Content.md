@@ -1,5 +1,3 @@
-Welcome to the Ruby-on-Rails-course Wiki Page!
-
 Ruby and Rails Topics - Wiki
 
 # Ruby Topics
