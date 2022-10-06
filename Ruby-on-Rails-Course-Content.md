@@ -104,11 +104,6 @@ Ruby and Rails Topics - Wiki
 * Thread Instance Methods
 * Fibres,RBS
 
-Rails Topics
-
-
-
-
 
 ### Metaprogramming introduction
 * How to integrate metaprogramming techniques into a custom class
